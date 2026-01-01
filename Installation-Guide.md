@@ -5,7 +5,7 @@
 Before you begin, ensure you have the following installed:
 
 - **Node.js** v20 LTS or higher - [Download](https://nodejs.org/)
-- **.NET SDK 9** - [Download](https://dotnet.microsoft.com/download)
+- **.NET SDK 10** - [Download](https://dotnet.microsoft.com/download)
 - **PostgreSQL** 14+ - [Download](https://www.postgresql.org/download/)
 - **Git** - [Download](https://git-scm.com/)
 
